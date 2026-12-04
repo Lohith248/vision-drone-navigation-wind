@@ -1,6 +1,8 @@
 # Drone in the wind
 
-![The trained policy flying the corridor, seen from the drone's camera](report_artifacts/demo_ppo_wind.gif)
+<img src="report_artifacts/policy_view.gif" width="448" alt="The trained policy flying past pillars, gates and moving balls, seen from the drone's camera">
+
+*What the policy sees: a 64x64 camera image. A sharper recording is in [demo_ppo_wind.mp4](report_artifacts/demo_ppo_wind.mp4).*
 
 A simulated drone flies down a cluttered corridor in gusty wind, using its front camera and its own state. The policy is PPO with a small vision transformer, trained in PyBullet. It sets three velocities: forward, sideways and up.
 
